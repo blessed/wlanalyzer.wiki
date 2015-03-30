@@ -5,7 +5,7 @@ CORE:
 - [CORE] implement dependency tracking among objects and messages
 
 GUI:
-- Prepare the main view of the analyzer window
+- Prepare the main view of the analyzer window. Please refer to GUI Ideas section. Work in progress on https://github.com/blessed/wlanalyzer/tree/gui
 
 OTHER:
 - Add doxygen documentation to the code
@@ -14,5 +14,13 @@ OTHER:
 ***
 GUI Ideas:
 - create a view similar to the view wireshark uses for packet representation
-- create a grapical timeline with the functionality of displaying messages on the timeline
-- create a graphical representation of a dependency directed graph between wayland objects
+https://www.wireshark.org/docs/wsug_html_chunked/ChUseMainWindowSection.html ![Wireshark main view](https://www.wireshark.org/docs/wsug_html_chunked/wsug_graphics/ws-main.png)
+    - Dockable and reorderable views - **done in pull request**
+    - Packet List view
+    - Message Structure/Dissection tree view
+    - Raw Message Hex dump 
+
+- create a grapical timeline with the functionality of displaying messages on the timeline. What we want to achieve is similar to both GUI and UX of the Trace Compass Histogram view. http://wiki.eclipse.org/index.php/Linux_Tools_Project/LTTng2/User_Guide#Histogram_View ![Trace Compass histogram view](http://wiki.eclipse.org/images/5/56/HistogramView.png)
+
+- create a graphical representation of a dependency directed graph between Wayland objects
+- create a sequence diagram representing message passing and object lifetime http://www.uml-diagrams.org/sequence-diagrams.html. Basically an extended version of Wireshark "Flow Graph" ![Wireshark Flow Graph](https://www.wireshark.org/lists/ethereal-dev/200506/jpglvrYamK9cl.jpg)
