@@ -23,7 +23,7 @@ https://www.wireshark.org/docs/wsug_html_chunked/ChUseMainWindowSection.html ![W
 - create a grapical timeline with the functionality of displaying messages on the timeline. What we want to achieve is similar to both GUI and UX of the Trace Compass Histogram view. 
     - http://wiki.eclipse.org/index.php/Linux_Tools_Project/LTTng2/User_Guide#Histogram_View 
       ![Trace Compass histogram view](http://wiki.eclipse.org/images/5/56/HistogramView.png)
-    - Basically it should be a [peristimulus time histogram (PSTH)](http://en.wikipedia.org/wiki/Peristimulus_time_histogram) with zooming and scrolling properties.![Peristimulus Time Histogram (PTSH)](http://www.tnb.ua.ac.be/publications/pub006/images/TNB_pub6_F05.gif)
+    - Basically it should be a [peristimulus time histogram (PSTH)](http://en.wikipedia.org/wiki/Peristimulus_time_histogram) with zooming and scrolling properties. ![Peristimulus Time Histogram (PTSH)](http://www.tnb.ua.ac.be/publications/pub006/images/TNB_pub6_F05.gif)
 
 
 - create a graphical representation of a dependency directed graph between Wayland objects
